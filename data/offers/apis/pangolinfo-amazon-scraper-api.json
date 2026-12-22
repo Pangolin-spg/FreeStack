@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "pangolinfo-amazon-scraper-api",
+    "name": "Pangolinfo Amazon Scraper API",
+    "slug": "pangolinfo-amazon-scraper-api",
+    "provider": "Pangolinfo",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Shopping",
+    "resource_type": "api",
+    "pricing_model": "free_credits",
+    "tags": [
+      "amazon",
+      "e-commerce",
+      "product-data",
+      "rest-api",
+      "scraping",
+      "free-credits"
+    ]
+  },
+  "description": "Amazon-specific REST API with six documented parsers for product detail, keyword search, category products, seller products, Best Sellers, and New Releases across 13 documented marketplaces. It returns JSON, raw HTML, or Markdown and requires an account and Bearer API key. The free plan provides 60 credits per month, with usage depending on output format.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Free credits",
+        "value": 60,
+        "period": "per month"
+      },
+      {
+        "name": "Structured JSON output",
+        "value": "1 credit",
+        "period": "per page"
+      },
+      {
+        "name": "Raw HTML or Markdown output",
+        "value": "1.5 credits",
+        "period": "per page"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "The official product page says “No credit card” and “Create an account No card and no sales call.”"
+    },
+    "validity": {
+      "type": "credit_based",
+      "duration": "Credits reset monthly.",
+      "auto_renewal": null
+    },
+    "restrictions": []
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Create an account to obtain an API key and use the free monthly credits."
+  },
+  "links": {
+    "official": "https://www.pangolinfo.com/amazon-scraper-api/",
+    "signup": null,
+    "documentation": "https://docs.pangolinfo.com/en-api-reference/amazonApi/amazonScrapeAPI",
+    "pricing": "https://www.pangolinfo.com/amazon-scraper-api/"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "pangolinfo-amazon-scraper-product",
+        "url": "https://www.pangolinfo.com/amazon-scraper-api/",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "pangolinfo-amazon-scraper-docs",
+        "url": "https://docs.pangolinfo.com/en-api-reference/amazonApi/amazonScrapeAPI",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "access.free_limits",
+        "quote": "60 free credits every month at no cost.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "access.free_limits",
+        "quote": "1 Credit Structured Amazon JSON / page 1.5 Credits Raw HTML or Markdown / page (1.5x)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "access.requirements.card_required",
+        "quote": "No credit card",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "access.requirements.account_required",
+        "quote": "Create an account No card and no sales call",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "eligibility.conditions",
+        "quote": "Copy your API key Available after registration",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-product",
+        "field_path": "description",
+        "quote": "The documented main endpoint supports six parser templates: product detail, keyword search, category products, seller products, Best Sellers and New Releases. It currently documents 13 marketplaces.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pangolinfo-amazon-scraper-docs",
+        "field_path": "description",
+        "quote": "Pangolinfo Amazon Scraper API reference: endpoint URL, Bearer authentication, US ZIP targeting parameters, and structured JSON/Markdown response examples.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submitted by Pangolinfo; official product and API reference claims were checked on 2026-12-22. Awaiting independent maintainer review."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "Pangolinfo (self-submission)"
+  }
+}

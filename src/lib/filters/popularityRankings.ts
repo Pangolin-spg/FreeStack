@@ -184,6 +184,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'firecrawl-web-scraping-api-free',
     'tavily-ai-search-api-free',
     'exa-ai-neural-search-api-free',
+    'pangolinfo-amazon-scraper-api',
     'github-rest-graphql-api',
     'google-maps-geocoding-api',
     'google-gemini-machine-learning-api',

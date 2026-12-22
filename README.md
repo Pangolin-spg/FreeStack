@@ -4,17 +4,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./public/assets/freestack-banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./public/assets/freestack-banner-light.svg" />
-    <img alt="FreeStack — Open-Source Directory of 8,469 Free Developer Tools, 108 Free AI & LLM APIs, 5,004 MCP Servers, and 2,426 Free Public APIs" src="./public/assets/freestack-banner-dark.svg" width="680" />
+    <img alt="FreeStack — Open-Source Directory of 8,470 Free Developer Tools, 108 Free AI & LLM APIs, 5,004 MCP Servers, and 2,427 Free Public APIs" src="./public/assets/freestack-banner-dark.svg" width="680" />
   </picture>
 </a>
 
-# FreeStack — 8,469 Free Developer Tools, Free AI & LLM APIs, 5,004 MCP Servers & 2,426 Free Public APIs (2026)
+# FreeStack — 8,470 Free Developer Tools, Free AI & LLM APIs, 5,004 MCP Servers & 2,427 Free Public APIs (2026)
 
 ### **Find more. Spend less. Build anything for `$0` — zero credit card traps, zero free-trial bait.**
 
-**🌐 Live Web App: [thefreestack.com](https://thefreestack.com)** · **🔎 Search All 8,469 Tools: [thefreestack.com/explore](https://thefreestack.com/explore)** · **📦 Source Repo: [github.com/aniketkolse/FreeStack](https://github.com/aniketkolse/FreeStack)**
+**🌐 Live Web App: [thefreestack.com](https://thefreestack.com)** · **🔎 Search All 8,470 Tools: [thefreestack.com/explore](https://thefreestack.com/explore)** · **📦 Source Repo: [github.com/aniketkolse/FreeStack](https://github.com/aniketkolse/FreeStack)**
 
-> **FreeStack** is an open-source, live-verified directory and JSON dataset of **`8,469` free developer resources** — including **`108` free AI & LLM APIs**, **`5,004` Model Context Protocol (MCP) servers & official SDKs**, **`2,426` free public APIs** (`1,151` requiring no API key and `1,099` CORS-enabled), **always-free cloud hosting**, **free serverless databases**, **security & networking tools**, and **student developer benefits**. Every listing documents real usage quotas, explicit credit-card rules (**`8,438` no-card tools**), and official HTTPS provider docs — with **zero time-limited free trials**.
+> **FreeStack** is an open-source, live-verified directory and JSON dataset of **`8,470` free developer resources** — including **`108` free AI & LLM APIs**, **`5,004` Model Context Protocol (MCP) servers & official SDKs**, **`2,427` free public APIs** (`1,151` requiring no API key and `1,099` CORS-enabled), **always-free cloud hosting**, **free serverless databases**, **security & networking tools**, and **student developer benefits**. Every listing documents real usage quotas, explicit credit-card rules (**`8,439` no-card tools**), and official HTTPS provider docs — with **zero time-limited free trials**.
 
 [![GitHub Stars](https://img.shields.io/github/stars/aniketkolse/FreeStack?style=for-the-badge&color=FFE359&labelColor=101014)](https://github.com/aniketkolse/FreeStack/stargazers)
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
@@ -27,7 +27,7 @@
 [![Gitleaks Secret Scan](https://github.com/aniketkolse/FreeStack/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/aniketkolse/FreeStack/actions/workflows/gitleaks.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL--3.0-59ACFF.svg)](./LICENSE)
 
-[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**13 Curated Hubs**](#-13-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,004 MCP Servers**](#-5004-free-mcp-servers--official-sdks) · [**2,426 Public APIs**](#-2426-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions)
+[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**13 Curated Hubs**](#-13-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,004 MCP Servers**](#-5004-free-mcp-servers--official-sdks) · [**2,427 Public APIs**](#-2427-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions)
 
 </div>
 
@@ -38,7 +38,7 @@
 - **Agent-Ready Discovery Suite (`Dec 19`)**: Published machine-readable agent discovery on thefreestack.com — [Content Signals](https://contentsignals.org) in `robots.txt` (`ai-train=no, search=yes, ai-input=yes`), Markdown content negotiation for agents sending `Accept: text/markdown`, an [RFC 9727](https://www.rfc-editor.org/rfc/rfc9727) API catalog with an OpenAPI description and `Link` discovery headers, [`/auth.md`](https://thefreestack.com/auth.md) (anonymous access, no registration), an MCP Server Card for the public search endpoint, and an Agent Skills discovery index. Every published endpoint is public and needs no account.
 - **Changelog + RSS feed**: [`/changelog`](https://thefreestack.com/changelog) lists the most recently verified listings by verification date (bulk re-verification collapsed into one honest summary), with an [`/changelog.xml`](https://thefreestack.com/changelog.xml) RSS 2.0 feed.
 - **New decision hubs**: [`/alternatives`](https://thefreestack.com/alternatives) (free replacements for paid tools), [`/compare`](https://thefreestack.com/compare) (head-to-head free-tier verdicts), [`/stacks`](https://thefreestack.com/stacks) (`$0` starter blueprints), [`/reports/free-tier-state-2026`](https://thefreestack.com/reports/free-tier-state-2026), plus [`/badge`](https://thefreestack.com/badge) (embed badges) and [`/submit`](https://thefreestack.com/submit).
-- **Catalog audit**: **`8,273` of `8,469` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`196`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,438` (`99.6%`)** explicitly no-credit-card.
+- **Catalog audit**: **`8,273` of `8,470` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`197`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,439` (`99.6%`)** explicitly no-credit-card.
 - **Security & compliance**: automated **CI**, **CodeQL** static analysis, **Gitleaks** secret scanning and scheduled link checks; strict hash-based CSP with zero `unsafe-inline` scripts; third-party logos explicitly excluded from the AGPL-3.0 license with a 48-hour brand-owner removal policy ([`TRADEMARKS.md`](./TRADEMARKS.md)).
 
 ---
@@ -47,16 +47,16 @@
 
 Developers searching Google or GitHub for **free developer tools**, **free AI & LLM APIs**, **free public APIs**, **MCP servers**, or **always-free cloud hosting** usually hit static Markdown lists packed with dead links, expired trials, and surprise credit-card walls.
 
-**FreeStack** turns `8,469` free developer resources into a fast, audited, Git-versioned workbench where every listing states its real limits upfront:
+**FreeStack** turns `8,470` free developer resources into a fast, audited, Git-versioned workbench where every listing states its real limits upfront:
 
 | Capability | **FreeStack ([thefreestack.com](https://thefreestack.com))** | Static Lists (`free-for.dev` / `public-apis`) |
 | :--- | :--- | :--- |
-| **Source Verification** | **`8,273 / 8,469` (`97.7%`) verified against official HTTPS sources** (`Dec 2026`); dead URLs purged | Frequent 404s, dead Heroku apps & stale links |
+| **Source Verification** | **`8,273 / 8,470` (`97.7%`) verified against official HTTPS sources** (`Dec 2026`); dead URLs purged | Frequent 404s, dead Heroku apps & stale links |
 | **Zero Free-Trial Bait** | **`0` trial-only listings** — permanent free tiers, OSS & student perks only | Mixes expiring 7–30 day trials with free tiers |
-| **Credit Card Filter** | Explicit `No Card Required` (**`8,438`** tools) filter across the entire catalog | Hidden until after signup |
+| **Credit Card Filter** | Explicit `No Card Required` (**`8,439`** tools) filter across the entire catalog | Hidden until after signup |
 | **Free AI & LLM APIs** | **`108`** AI models, inference APIs & frameworks filterable by modality & context window | Scattered across Gists & spreadsheets |
 | **MCP Servers Directory** | **`5,004`** MCP servers & official SDKs filterable by Official (`451` tagged / `456` collection incl. 5 featured), language & runtime | Unfilterable multi-MB README files |
-| **Free Public APIs** | **`2,426`** APIs filterable by `no-api-key` (**`1,151`**) and `cors-enabled` (**`1,099`**) | Plain table with no multi-facet filtering |
+| **Free Public APIs** | **`2,427`** APIs filterable by `no-api-key` (**`1,151`**) and `cors-enabled` (**`1,099`**) | Plain table with no multi-facet filtering |
 | **Programmatic & AI Feeds** | Static JSON catalog, `/api/quality-report`, `/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, API catalog & MCP Server Card | Manual Markdown scraping |
 | **Privacy & Legal Clarity** | **0 cookies, 0 ad trackers** (cookieless Cloudflare Web Analytics only), self-hosted fonts & logos, [`TRADEMARKS.md`](./TRADEMARKS.md) | Third-party trackers or unclear licensing |
 
@@ -85,7 +85,7 @@ Jump directly into high-intent hubs on **[thefreestack.com/collections](https://
 
 | Curated Collection | Live Count | What You Get | Direct Link |
 | :--- | :---: | :--- | :--- |
-| **🪪 Free Developer Tools (No Credit Card)** | **`8,438`** | Tools, AI APIs, hosting, databases & MCP servers with `$0` and zero card required | [`/collections/no-credit-card`](https://thefreestack.com/collections/no-credit-card) |
+| **🪪 Free Developer Tools (No Credit Card)** | **`8,439`** | Tools, AI APIs, hosting, databases & MCP servers with `$0` and zero card required | [`/collections/no-credit-card`](https://thefreestack.com/collections/no-credit-card) |
 | **🤖 Free AI & LLM APIs (No Credit Card)** | **`88`** | Free LLM inference APIs, vision/speech models, Colab & Kaggle GPUs, embeddings & agent SDKs | [`/collections/free-llm-apis`](https://thefreestack.com/collections/free-llm-apis) |
 | **🔌 Free Public APIs (No API Key)** | **`1,151`** | Open REST & JSON APIs requiring zero signup, zero OAuth, and zero API keys | [`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis) |
 | **🌐 Free CORS-Enabled Public APIs** | **`1,099`** | Browser-ready APIs callable directly via `fetch()` without a backend proxy | [`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis) |
@@ -120,9 +120,9 @@ Connect **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, VS Code**, and c
 
 ---
 
-## 🔌 `2,426` Free Public APIs (No API Key & CORS-Enabled)
+## 🔌 `2,427` Free Public APIs (No API Key & CORS-Enabled)
 
-Need live JSON endpoints for hackathons, dashboards, AI search, or frontend demos? FreeStack indexes **`2,426` live-checked public APIs** ([browse APIs](https://thefreestack.com/category/apis-integrations)) across `53` subcategories:
+Need live JSON endpoints for hackathons, dashboards, AI search, or frontend demos? FreeStack indexes **`2,427` live-checked public APIs** ([browse APIs](https://thefreestack.com/category/apis-integrations)) across `53` subcategories:
 
 - **AI Web Search & Scraping APIs:** [Firecrawl Free Tier](https://thefreestack.com/offer/firecrawl-web-scraping-api-free), [Tavily AI Search API](https://thefreestack.com/offer/tavily-ai-search-api-free), [Exa AI Neural Search API](https://thefreestack.com/offer/exa-ai-neural-search-api-free).
 - **`1,151` No-API-Key Public APIs:** Call REST & JSON endpoints immediately with zero signup ([`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis)).
@@ -138,7 +138,7 @@ Ordered **Most Popular → Least Popular** so everyday production essentials app
 | :-: | :--- | :--- | :---: | :---: | :--- |
 | `01` | **AI Models & Free AI APIs** | [`/category/ai-ml`](https://thefreestack.com/category/ai-ml) | `108` | `11` | NVIDIA NIM API, Google Gemini API, GroqCloud, Cerebras, SambaNova, Kaggle GPU/TPU, PyTorch, vLLM, Voyage AI, ElevenLabs, LlamaIndex, Ollama |
 | `02` | **MCP Servers** | [`/category/mcp`](https://thefreestack.com/category/mcp) | `5,004` | `64` | Official MCP Registry, Official MCP Inspector, Chrome DevTools MCP, 10 Official MCP SDKs, GitHub, Playwright, Context7, Cloudflare & Supabase MCPs |
-| `03` | **Free Public APIs** | [`/category/apis-integrations`](https://thefreestack.com/category/apis-integrations) | `2,426` | `53` | Firecrawl, Tavily AI Search, Exa AI, Open-Meteo, Resend, `1,151` no-API-key & `1,099` CORS-enabled REST APIs |
+| `03` | **Free Public APIs** | [`/category/apis-integrations`](https://thefreestack.com/category/apis-integrations) | `2,427` | `53` | Firecrawl, Tavily AI Search, Exa AI, Open-Meteo, Resend, `1,151` no-API-key & `1,099` CORS-enabled REST APIs |
 | `04` | **Frontend & Design Tools** | [`/category/design-creative`](https://thefreestack.com/category/design-creative) | `107` | `8` | Figma Starter, TrueDraft CAD, Tailwind CSS, Astro, Svelte & SvelteKit, shadcn/ui, Lucide, Three.js, GradientDeck UI |
 | `05` | **Cloud & Free Hosting** | [`/category/cloud-hosting`](https://thefreestack.com/category/cloud-hosting) | `107` | `10` | Cloudflare Pages & Workers, Vercel Hobby, Oracle Always Free, Render, E2B Sandboxes, Daytona, Coolify, Dokploy |
 | `06` | **Databases & Backend** | [`/category/databases-backend`](https://thefreestack.com/category/databases-backend) | `126` | `10` | Supabase, Neon Serverless Postgres, MongoDB Atlas M0, Upstash Redis, Turso, Drizzle ORM, ElysiaJS, Convex |
@@ -165,10 +165,10 @@ Combine live-verified, no-credit-card building blocks straight from FreeStack ([
 
 ## 🔌 Consume FreeStack Programmatically (JSON Feeds & AI Discovery)
 
-FreeStack is deployed on **Cloudflare Pages** as **8,727 pre-rendered static HTML pages** plus fast, globally cached JSON and AI discovery feeds you can query directly from scripts, CLIs, or LLM agents:
+FreeStack is deployed on **Cloudflare Pages** as **8,740 pre-rendered static HTML pages** plus fast, globally cached JSON and AI discovery feeds you can query directly from scripts, CLIs, or LLM agents:
 
 ```bash
-# Fetch live catalog verification & quality metrics (8,273 / 8,469 verified)
+# Fetch live catalog verification & quality metrics (8,273 / 8,470 verified)
 curl -s "https://thefreestack.com/api/quality-report"
 
 # Fetch machine-readable AI catalog manifest (categories, collections, counts)
@@ -177,7 +177,7 @@ curl -s "https://thefreestack.com/.well-known/ai-catalog.json"
 # Fetch AI-friendly plain-text directory index for LLM context
 curl -s "https://thefreestack.com/llms.txt"
 
-# Fetch the full catalog dataset (JSON array of 8,469 offers)
+# Fetch the full catalog dataset (JSON array of 8,470 offers)
 curl -s "https://thefreestack.com/_data/catalog-index.json"
 ```
 
@@ -190,8 +190,8 @@ console.log(`FreeStack indexes ${catalog.entries[0].data.counts.offers} free too
 
 | Endpoint | Purpose |
 | :--- | :--- |
-| `GET /api/health` | Live catalog readiness JSON with total offer (`8,469`) and category (`11`) counts |
-| `GET /api/quality-report` | Live verification breakdown (`8,273` verified, `196` needs_review, `0` unverified) & claim coverage |
+| `GET /api/health` | Live catalog readiness JSON with total offer (`8,470`) and category (`11`) counts |
+| `GET /api/quality-report` | Live verification breakdown (`8,273` verified, `197` needs_review, `0` unverified) & claim coverage |
 | `GET /_data/catalog-index.json` | The complete machine-readable catalog dataset |
 | `GET /llms.txt` & `GET /llms-full.txt` | AI-friendly plain-text catalog index and curated stack summaries for LLM agents & AI search |
 | `GET /.well-known/ai-catalog.json` | Machine-readable JSON catalog manifest for AI harnesses and crawlers |
@@ -213,13 +213,13 @@ console.log(`FreeStack indexes ${catalog.entries[0].data.counts.offers} free too
 ## ❓ Frequently Asked Questions
 
 **What is FreeStack?**
-FreeStack is an open-source web directory ([thefreestack.com](https://thefreestack.com)) and Git-versioned JSON catalog of **`8,469` free developer resources**, **`108` free AI & LLM APIs**, **`5,004` Model Context Protocol (MCP) servers**, **`2,426` free public APIs**, **always-free cloud hosting**, **databases**, **security tools**, and **student developer packs** — with verified quotas, official source citations, and explicit credit-card requirements.
+FreeStack is an open-source web directory ([thefreestack.com](https://thefreestack.com)) and Git-versioned JSON catalog of **`8,470` free developer resources**, **`108` free AI & LLM APIs**, **`5,004` Model Context Protocol (MCP) servers**, **`2,427` free public APIs**, **always-free cloud hosting**, **databases**, **security tools**, and **student developer packs** — with verified quotas, official source citations, and explicit credit-card requirements.
 
 **Are the links and offers on FreeStack actually verified?**
-Yes, with honest exceptions. **`8,273` of `8,469` (`97.7%`)** listings are marked `verified` against official HTTPS websites or GitHub repositories with quoted evidence claims, and **`196`** WAF/bot-protected or self-submitted sites are explicitly marked `needs_review` instead of faking verification.
+Yes, with honest exceptions. **`8,273` of `8,470` (`97.7%`)** listings are marked `verified` against official HTTPS websites or GitHub repositories with quoted evidence claims, and **`197`** WAF/bot-protected or self-submitted sites are explicitly marked `needs_review` instead of faking verification.
 
 **Does FreeStack include expiring free trials or hidden credit-card walls?**
-No. All time-limited `free_trial`-only offers have been removed from the catalog (`0` trial-only listings), and **`8,438` (`99.6%`)** listings are explicitly verified as **`No Credit Card Required`** ([browse No-Card Resources](https://thefreestack.com/collections/no-credit-card)).
+No. All time-limited `free_trial`-only offers have been removed from the catalog (`0` trial-only listings), and **`8,439` (`99.6%`)** listings are explicitly verified as **`No Credit Card Required`** ([browse No-Card Resources](https://thefreestack.com/collections/no-credit-card)).
 
 **Where can I find free AI APIs and LLM models with no credit card?**
 Open [`/collections/free-llm-apis`](https://thefreestack.com/collections/free-llm-apis) or [`/category/ai-ml`](https://thefreestack.com/category/ai-ml) to compare `108` free AI APIs and open-weights tools (NVIDIA NIM, Google Gemini, GroqCloud, Cerebras, SambaNova, OpenRouter, Voyage AI, Kaggle GPU/TPU, PyTorch, vLLM, and Ollama) by modality and context window.
@@ -249,7 +249,7 @@ cp .env.example .env
 npm run dev
 ```
 
-For **Cloudflare Pages** production static builds (outputs all `8,727` pre-rendered SEO pages, static search/detail shards, and `_headers` into `dist-pages/`):
+For **Cloudflare Pages** production static builds (outputs all `8,740` pre-rendered SEO pages, static search/detail shards, and `_headers` into `dist-pages/`):
 
 ```bash
 SITE_URL=https://thefreestack.com npm run build:pages
@@ -262,14 +262,14 @@ See [**DEPLOY.md**](./DEPLOY.md) for the exact Cloudflare Pages Git settings, `t
 | Script | What It Does |
 | :--- | :--- |
 | `npm run dev` | Starts local Express + Vite development server on port `3000` |
-| `npm run build:pages` | Builds the complete Cloudflare Pages static site (`dist-pages/`): `8,727` pre-rendered SEO HTML pages, static search index, 200 detail shards, `sitemap.xml`, `llms.txt`, `changelog.xml` & strict CSP `_headers` |
+| `npm run build:pages` | Builds the complete Cloudflare Pages static site (`dist-pages/`): `8,740` pre-rendered SEO HTML pages, static search index, 200 detail shards, `sitemap.xml`, `llms.txt`, `changelog.xml` & strict CSP `_headers` |
 | `npm run build` | Builds the local Node/Express production bundle (`dist/`, `dist-server/server.js`) & Brotli/Gzip companions |
 | `npm run start:prod` | Runs the compiled local Node server (`node dist-server/server.js`) |
-| `npm run verify` | Full release gate: `lint` + `test` (`155` tests) + `validate:data` (`8,469` offers) + `build` + `perf:check` |
+| `npm run verify` | Full release gate: `lint` + `test` (`155` tests) + `validate:data` (`8,470` offers) + `build` + `perf:check` |
 | `npm run lint` | Runs strict TypeScript compiler checks (`tsc --noEmit`) |
 | `npm test` | Executes unit, catalog parity, Cloudflare Pages shard, logo, SEO, AI visibility & server security tests (`155` tests) |
-| `npm run validate:data` | Validates all `8,469` offers against schema, HTTPS, provider-evidence & XSS/URL safety rules |
-| `npm run check:internal-links` | Verifies all `8,469` offer pages have internal SSR crawl paths with zero orphan pages |
+| `npm run validate:data` | Validates all `8,470` offers against schema, HTTPS, provider-evidence & XSS/URL safety rules |
+| `npm run check:internal-links` | Verifies all `8,470` offer pages have internal SSR crawl paths with zero orphan pages |
 | `npm run perf:check` | Enforces JS (`<= 150 KB` gzip), CSS, font (`<= 100 KB`), bootstrap payload & logo (`<= 5 KB`) performance budgets |
 | `npm run test:e2e` | End-to-end live server smoke tests covering routes, ETag/304 caching, facets & rate-limit behavior |
 | `npm run check:links` | Audits outbound `https://` links with SSRF/private-IP protection (`--dry-run` supported) |
@@ -297,7 +297,7 @@ Before opening a Pull Request:
 
 ## 🔒 Security, Performance, Privacy & Cloudflare Pages Edge Hosting
 
-- **Cloudflare Pages Global Edge Delivery (`dist-pages/`)**: Pre-renders all `8,727` canonical HTML pages with `FAQPage` + `BreadcrumbList` JSON-LD, zero-CLS inlined route data, `X-Robots-Tag` crawl controls, and 1-year immutable edge caching on `/assets/*`, `/logos/*`, and `/fonts/*` (`0` cold starts, unlimited free bandwidth).
+- **Cloudflare Pages Global Edge Delivery (`dist-pages/`)**: Pre-renders all `8,740` canonical HTML pages with `FAQPage` + `BreadcrumbList` JSON-LD, zero-CLS inlined route data, `X-Robots-Tag` crawl controls, and 1-year immutable edge caching on `/assets/*`, `/logos/*`, and `/fonts/*` (`0` cold starts, unlimited free bandwidth).
 - **Automated Security Pipeline (4 GitHub Actions Workflows)**: Continuous `CI` (lint, `155` tests, catalog validation, orphan-link check, build, perf budgets, npm audit), **CodeQL Static Analysis**, **Gitleaks Secret Scanning**, and scheduled **Link Checks**.
 - **Strict Performance Budgets**: First-load JS within the enforced `< 150 KB` gzip budget, a compact home data bootstrap payload, `0` third-party network requests, and every provider logo in `public/logos/` kept strictly `<= 5 KB`.
 - **Zero Cookies, Zero Trackers & Zero-`unsafe-inline` CSP**: Variable fonts (`@fontsource-variable/*`) and all `1,900+` logos (`/logos/*`) are self-hosted on-origin under a strict hash-based Content Security Policy (`default-src 'self'`, `script-src 'self'`, `img-src 'self' data: blob:`, `frame-ancestors 'none'`), `HSTS preload`, and `X-Frame-Options: DENY` enforced via generated `dist-pages/_headers`.
@@ -317,7 +317,7 @@ Before opening a Pull Request:
 
 <div align="center">
 
-**🌐 Explore all `8,469` free developer resources, `108` free AI & LLM APIs, `5,004` MCP servers & `2,426` public APIs at [thefreestack.com](https://thefreestack.com)**
+**🌐 Explore all `8,470` free developer resources, `108` free AI & LLM APIs, `5,004` MCP servers & `2,427` public APIs at [thefreestack.com](https://thefreestack.com)**
 
 **⭐ Star [aniketkolse/FreeStack](https://github.com/aniketkolse/FreeStack) if it helped you build and ship for `$0`!**
 

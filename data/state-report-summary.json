@@ -1,24 +1,24 @@
 {
-  "totalOffers": 8469,
+  "totalOffers": 8470,
   "verifiedCount": 8273,
-  "needsReviewCount": 196,
+  "needsReviewCount": 197,
   "cardRequiredCounts": {
-    "not_required": 8438,
+    "not_required": 8439,
     "required": 27,
     "unknown": 4
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8467
+    "unknown": 8468
   },
   "kycCounts": {
     "not_required": 0,
     "required": 7,
-    "unknown": 8462
+    "unknown": 8463
   },
   "evidenceTypeCounts": {
-    "pricing_doc": 165,
+    "pricing_doc": 166,
     "docs": 1018,
     "github_repo": 7232,
     "other": 54
@@ -77,10 +77,10 @@
     {
       "slug": "apis-integrations",
       "name": "APIs",
-      "total": 2426,
+      "total": 2427,
       "verified": 2231,
-      "needsReview": 195,
-      "noCard": 2425
+      "needsReview": 196,
+      "noCard": 2426
     },
     {
       "slug": "design-creative",

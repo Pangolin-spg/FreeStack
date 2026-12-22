@@ -75,6 +75,21 @@ test('every cataloged offer resolves to an existing official logo file in public
   );
 });
 
+test('APIs category includes the self-submitted Pangolinfo Amazon Scraper API as needs_review with its official logo', () => {
+  const offers = loadOffersFromDisk();
+  const apis = offers.filter((offer) => offer.classification.category === 'apis-integrations');
+  const verified = apis.filter((offer) => offer.verification.status === 'verified');
+  const needsReview = apis.filter((offer) => offer.verification.status === 'needs_review');
+  const pangolinfo = apis.find((offer) => offer.identity.slug === 'pangolinfo-amazon-scraper-api');
+
+  assert.equal(apis.length, 2427, `Expected 2427 APIs, found ${apis.length}`);
+  assert.equal(verified.length, 2231, `Expected 2231 verified APIs, found ${verified.length}`);
+  assert.equal(needsReview.length, 196, `Expected 196 APIs awaiting review, found ${needsReview.length}`);
+  assert.ok(pangolinfo, 'Expected the Pangolinfo Amazon Scraper API catalog entry');
+  assert.equal(pangolinfo.verification.status, 'needs_review');
+  assert.equal(resolveOfferBrandLogoSrc(pangolinfo), '/logos/pangolinfo.png');
+});
+
 test('specific AI models and 3rd-party company integrations resolve to their exact model or company logos', () => {
   const offers = loadOffersFromDisk();
   const bySlug = new Map(offers.map((o) => [o.identity.slug, o]));

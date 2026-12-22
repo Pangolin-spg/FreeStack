@@ -77,6 +77,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   // APIs & Integrations
   'github-rest-graphql-api': '/logos/github.svg',
   'melega-space-public-read-api': '/logos/brand-melegaspace.webp',
+  'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
   'open-meteo-weather-api': '/logos/open-meteo.webp',
   'resend-free-tier': '/logos/resend.svg',
   'firecrawl-web-scraping-api-free': '/logos/brand-firecrawl.svg',
