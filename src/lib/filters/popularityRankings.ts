@@ -184,7 +184,6 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'firecrawl-web-scraping-api-free',
     'tavily-ai-search-api-free',
     'exa-ai-neural-search-api-free',
-    'pangolinfo-amazon-scraper-api',
     'github-rest-graphql-api',
     'google-maps-geocoding-api',
     'google-gemini-machine-learning-api',
@@ -731,6 +730,11 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'maxgrowth-ai-search-tools',
     'kunavo-api-error-diagnoser',
     'agnost-ai-agent-evals',
+    'gh-pull-dashboard',
+    'taskrail-agent-cli',
+    'zen-workload-cli',
+    'binorytools-json-formatter',
+    'amafloat-local-inference',
   ],
 
   'security-networking': [

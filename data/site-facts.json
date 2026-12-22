@@ -11,7 +11,7 @@
     "domain": "thefreestack.com",
     "canonicalUrl": "https://thefreestack.com/",
     "tagline": "Find more. Spend less. Build anything.",
-    "oneLineSummary": "FreeStack is an open-source, login-free directory of 8,470 free developer resources, including 108 free AI & LLM APIs, 5,004 MCP servers, and 2,427 free public APIs, each with documented usage limits, explicit payment card rules, and official source links.",
+    "oneLineSummary": "FreeStack is an open-source, login-free directory of 8,475 free developer resources, including 108 free AI & LLM APIs, 5,004 MCP servers, and 2,427 free public APIs, each with documented usage limits, explicit payment card rules, and official source links.",
     "shortDescription": "FreeStack is an open-source, account-free directory of verified free developer tools, free AI APIs, MCP servers, and public APIs. Every listing cites official sources for its limits, payment card rules, and eligibility — no paid placements, no expiring trial bait.",
     "longDescription": "FreeStack is an independent, open-source (AGPL-3.0), account-free directory of free developer tools, free AI and LLM APIs, Model Context Protocol (MCP) servers, public REST APIs, always-free cloud tiers, databases, learning materials, and student packs. Each listing documents its free tier from the provider's own pricing or documentation, records payment card and signup requirements explicitly — unknowns stay labeled unknown, never guessed — and separates permanent free plans from time-limited trials. Listings that have not passed human verification are flagged needs_review and excluded from search indexes. There are no paid placements, no affiliate links, and no login walls; the full catalog is published as an open dataset.",
     "license": "AGPL-3.0-only (original code and metadata; third-party logos excluded)",
@@ -28,8 +28,8 @@
     }
   },
   "catalogMetrics": {
-    "totalOffers": 8470,
-    "verifiedOffers": 8273,
+    "totalOffers": 8475,
+    "verifiedOffers": 8278,
     "verifiedPercent": 97.7,
     "needsReviewOffers": 197,
     "unverifiedOffers": 0,
@@ -38,7 +38,7 @@
     "noCreditCardPercent": 99.6,
     "categoriesCount": 11,
     "curatedCollectionsCount": 16,
-    "prerenderedHtmlPages": 8740,
+    "prerenderedHtmlPages": 8745,
     "highlights": {
       "aiModelsAndApis": 108,
       "mcpServers": 5004,

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "zen-workload-cli",
+    "name": "Zen",
+    "slug": "zen-workload-cli",
+    "provider": "dodge1218",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CLI & Terminal Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "cli",
+      "python",
+      "open-source",
+      "ai-agents",
+      "mcp",
+      "monitoring",
+      "process-management",
+      "os:linux",
+      "os:windows"
+    ]
+  },
+  "description": "Zen checks CPU and memory headroom and coordinates foreground jobs across terminals on Windows and Linux. Download the v0.2.0rc2 wheel and SHA256SUMS. In a Python 3.10+ virtual environment, run python -m pip install --no-index ./zen_agent-0.2.0rc2-py3-none-any.whl then zen doctor.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Local diagnostics and workload admission",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "No account, model, daemon or extra runtime packages required. Payment cards are not explicitly discussed."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "The cooperative queue does not enforce memory limits or control unrelated jobs."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Python 3.10 or newer."
+  },
+  "links": {
+    "official": "https://github.com/dodge1218/zen",
+    "signup": null,
+    "documentation": "https://github.com/dodge1218/zen#install-zen",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "readme",
+        "url": "https://github.com/dodge1218/zen/blob/main/README.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/dodge1218/zen/blob/main/LICENSE",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "pyproject",
+        "url": "https://github.com/dodge1218/zen/blob/main/pyproject.toml",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.free_limits[0]",
+        "quote": "of this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights",
+        "confidence": "high",
+        "notes": "MIT grants permission to use the local software. No numeric quota is stated."
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.requirements.account_required",
+        "quote": "No account, model, daemon or extra runtime packages required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.requirements.card_required",
+        "quote": "No account, model, daemon or extra runtime packages required.",
+        "confidence": "high",
+        "notes": "The installation guide does not explicitly address payment cards. Recorded as unknown."
+      },
+      {
+        "source_id": "pyproject",
+        "field_path": "eligibility.conditions",
+        "quote": "requires-python = \">=3.10\"",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.restrictions[0]",
+        "quote": "The pool tracks requests. It cannot cap actual memory use or protect against an unrelated launch.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Run `zen` for CPU and memory headroom.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Use the same local Zen queue and pool for each authorized foreground command.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "python -m pip install --no-index ./zen_agent-0.2.0rc2-py3-none-any.whl\nzen doctor",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "license",
+        "field_path": "eligibility.student_access",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-22",
+    "notes": "Maintainer submission by dodge1218 (PR #85). All evidence quotes independently re-verified verbatim against dodge1218/zen on 2026-12-22; install snippet refreshed from v0.2.0rc1 to v0.2.0rc2 to match the live README. Card policy not stated in official docs; kept unknown."
+  },
+  "metadata": {
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "dodge1218",
+    "evidence_type": "github_repo"
+  }
+}

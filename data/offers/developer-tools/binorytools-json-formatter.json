@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "binorytools-json-formatter",
+    "name": "binorytools JSON Formatter",
+    "slug": "binorytools-json-formatter",
+    "provider": "binorytools",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Debugging",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "json",
+      "formatter",
+      "validator",
+      "browser",
+      "jsonpath"
+    ]
+  },
+  "description": "Format and validate JSON in a browser workspace with an editable tree, JSONPath queries, and original large-number tokens preserved during formatting.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "HTTPS URL import size",
+        "value": "5 MB",
+        "period": "per import"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official page states no account is required. It does not state a payment-card policy."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "URL imports require cross-origin access.",
+      "JSONPath filter numbers use JavaScript precision. Use strings for large identifiers."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://binorytools.com/tools/json-formatter/",
+    "signup": null,
+    "documentation": "https://binorytools.com/tools/json-formatter/",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "formatter-docs",
+        "url": "https://binorytools.com/tools/json-formatter/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "formatter-docs",
+        "field_path": "access.free_limits",
+        "quote": "Up to 5 MB.",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      },
+      {
+        "source_id": "formatter-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "No account required.",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      },
+      {
+        "source_id": "formatter-docs",
+        "field_path": "classification.pricing_model",
+        "quote": "\"price\":\"0\",\"priceCurrency\":\"USD\"",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      },
+      {
+        "source_id": "formatter-docs",
+        "field_path": "access.restrictions",
+        "quote": "The site must allow cross-origin access.",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      },
+      {
+        "source_id": "formatter-docs",
+        "field_path": "access.restrictions",
+        "quote": "Filter numbers use JavaScript precision. Use strings for large identifiers.",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      },
+      {
+        "source_id": "formatter-docs",
+        "field_path": "description",
+        "quote": "It preserves the digits, number spelling, escape sequences, key order and even duplicate names.",
+        "confidence": "high",
+        "notes": "Quoted from the official page, including structured price metadata where indicated."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-22",
+    "notes": "Affiliated submission by a764506248 / Arlo for Jinxin (binorytools maintainer; PR #86, closes #65). All 6 evidence quotes independently re-verified verbatim against binorytools.com/tools/json-formatter/ on 2026-12-22. Live page HTTP 200 with no ads or login wall. Card policy not stated, kept unknown; source license not asserted."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "a764506248",
+    "evidence_type": "docs"
+  }
+}

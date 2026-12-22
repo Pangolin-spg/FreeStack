@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 96 96">
+  <title>binorytools</title>
+  <defs>
+    <linearGradient id="stem" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#22d3f5"/>
+      <stop offset="1" stop-color="#2360ff"/>
+    </linearGradient>
+    <linearGradient id="loop" x1=".85" y1=".05" x2=".22" y2="1">
+      <stop stop-color="#4885ff"/>
+      <stop offset=".54" stop-color="#2955f6"/>
+      <stop offset="1" stop-color="#4934e8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#stem)" d="M5 62 15 23C18 11 27 4 40 4H48L42 25Z"/>
+  <path fill="url(#loop)" fill-rule="evenodd" d="M4 73 44 33C71 6 110 37 86 72Q72 92 45 92H23Q5 92 4 73ZM33 71H47Q59 71 66 61C74 49 63 41 54 50Z"/>
+</svg>

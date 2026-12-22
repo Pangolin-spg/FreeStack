@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "amafloat-local-inference",
+    "name": "AmaFloat",
+    "slug": "amafloat-local-inference",
+    "provider": "AmaLS367",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CLI & Terminal Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "cli",
+      "local-ai",
+      "llm",
+      "rust",
+      "inference",
+      "compression"
+    ]
+  },
+  "description": "Run language models locally with less GPU memory. AmaFloat compresses BF16 weights losslessly and restores them bit for bit during inference. It includes a CLI and an OpenAI-compatible server.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Offline inference with downloaded weights",
+        "value": null,
+        "period": "per local model"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The CLI documentation covers offline use but does not state a payment card requirement."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Local model directories must include config.json, tokenizer.json and weights."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Apache-2.0 license."
+  },
+  "links": {
+    "official": "https://github.com/AmaLS367/AmaFloat",
+    "signup": null,
+    "documentation": "https://github.com/AmaLS367/AmaFloat/blob/master/docs/cli.md",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "amafloat-repo",
+        "url": "https://github.com/AmaLS367/AmaFloat",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "amafloat-cli",
+        "url": "https://github.com/AmaLS367/AmaFloat/blob/master/docs/cli.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "amafloat-repo",
+        "field_path": "classification.pricing_model",
+        "quote": "Licensed under [Apache-2.0](LICENSE).",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "amafloat-repo",
+        "field_path": "eligibility.conditions",
+        "quote": "Licensed under [Apache-2.0](LICENSE).",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "amafloat-cli",
+        "field_path": "access.free_limits",
+        "quote": "Use the same model ID with `run`, `serve` or `benchmark` to reuse it offline.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "amafloat-cli",
+        "field_path": "access.restrictions",
+        "quote": "A local directory needs `config.json`, `tokenizer.json` and the weights.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-22",
+    "notes": "Maintainer submission by AmaLS367 (PR #90, closes #70). All 4 evidence quotes independently re-verified verbatim against AmaLS367/AmaFloat on 2026-12-22. Card and account policies not stated in official docs; kept unknown."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "AmaLS367",
+    "evidence_type": "github_repo"
+  }
+}

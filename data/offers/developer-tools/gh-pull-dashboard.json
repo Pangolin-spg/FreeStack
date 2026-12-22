@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "gh-pull-dashboard",
+    "name": "gh-pull",
+    "slug": "gh-pull-dashboard",
+    "provider": "Shiqi Cao",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Git & Code Collaboration",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "github-cli",
+      "pull-requests",
+      "code-review"
+    ]
+  },
+  "description": "A local GitHub CLI dashboard for finding pull requests across repositories, following stacked PRs and opening failing checks.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Matching pull requests",
+        "value": 1000,
+        "period": "per dashboard search"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official documentation does not specify a payment card requirement."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "GitHub Enterprise hosts are not supported."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Requires a GitHub.com account."
+  },
+  "links": {
+    "official": "https://github.com/shiqicao/gh-pull",
+    "documentation": "https://github.com/shiqicao/gh-pull/blob/0d4a2bb425d2e5328684338deb023dc4fcf2e7ed/README.md",
+    "pricing": null,
+    "signup": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "readme",
+        "url": "https://github.com/shiqicao/gh-pull/blob/0d4a2bb425d2e5328684338deb023dc4fcf2e7ed/README.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/shiqicao/gh-pull/blob/0d4a2bb425d2e5328684338deb023dc4fcf2e7ed/LICENSE",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.free_limits[0]",
+        "quote": "All dashboard searches, including Created by me, expose at most 1,000 matches, with a notice when that limit applies.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.requirements.account_required",
+        "quote": "A **GitHub.com** account is required; GitHub Enterprise hosts are not supported.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "eligibility.conditions",
+        "quote": "A **GitHub.com** account is required; GitHub Enterprise hosts are not supported.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.restrictions[0]",
+        "quote": "A **GitHub.com** account is required; GitHub Enterprise hosts are not supported.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-22",
+    "notes": "Maintainer submission by shiqicao (PR #82, closes #63). All 5 evidence quotes independently re-verified verbatim against pinned commit 0d4a2bb4 on 2026-12-22. Card policy not stated in official docs; kept unknown."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "shiqicao",
+    "evidence_type": "docs"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" font-family="Segoe UI,Arial,sans-serif"><g transform="translate(7 4) scale(1)" fill="#75ebc7">
+<path d="M6 22 A12 12 0 0 1 18 10 H108 L88 30 H6Z"/>
+<path d="M6 90 L88 10 H109 V30 L27 110 H6Z"/>
+<path d="M6 110 L26 90 H109 V98 A12 12 0 0 1 97 110Z"/>
+<circle cx="19" cy="54" r="10" fill="#ffbf72"/><circle cx="96" cy="66" r="10" fill="#ffbf72"/></g></svg>

@@ -8,17 +8,17 @@ FreeStack deploys directly to **Cloudflare Pages** as a pre-rendered static edge
 
 Running `npm run build:pages` executes [`scripts/build-pages.ts`](./scripts/build-pages.ts) and generates `dist-pages/`:
 
-- **8,740 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
+- **8,745 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
   - `/` (Homepage), `/explore`, `/categories`, `/collections`, `/learning`, `/students`, `/about`, `/privacy`, `/privacy-requests`, `/terms`, `/design-system`, `/search`, `/saved`, and native `/404.html`
-  - All **13 Curated Collections** (`/collections/<slug>`)
+  - All **16 Curated Collections** (`/collections/<slug>`)
   - All **11 Categories** (`/category/<slug>`) plus all crawlable paginated pages (`/category/<slug>/page/<n>`)
-  - All **8,470 Offers** (`/offer/<slug>`; 8,273 verified = indexable, 197 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
+  - All **8,475 Offers** (`/offer/<slug>`; 8,278 verified = indexable, 197 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
 - **Zero-API-Latency Client Search & Sharded Details (`/_data/`)**:
   - `/_data/catalog-index.json` (lazy-loaded once when filtering/searching in SPA mode, running the exact `OfferCatalogIndex` engine client-side)
   - `/_data/details/000.json`..`199.json` (200 deterministic FNV-1a shards so SPA offer-detail clicks fetch ~35 KB gzip from Cloudflare's edge)
-- **SEO & AI Discovery Endpoints**: `/robots.txt` (spec-valid: wildcard `Allow: /`, all search & AI bots each with an explicit `Allow: /` group, + `Sitemap: https://thefreestack.com/sitemap.xml`, zero `Content-Signal:` lines), `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, `/.well-known/ard.json`, `/.well-known/security.txt`, `/api/health`, `/api/quality-report`, `/og-image.png`, targeted `/og/report/*`, `/og/collection/*`, `/og/offer/*`, `/og/category/*`, and favicons.
+- **SEO & AI Discovery Endpoints**: `/robots.txt` (spec-valid: wildcard `Allow: /`, all search & AI bots each with an explicit `Allow: /` group, + `Sitemap: https://thefreestack.com/sitemap.xml`, zero `Content-Signal:` lines), `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, `/.well-known/ard.json`, `/.well-known/security.txt`, `/api/health`, `/api/quality-report`, `/og-image.png`, targeted `/og/report/*`, `/og/collection/*`, `/og/stack/*`, `/og/offer/*`, `/og/category/*`, and favicons.
 - **Automated Edge Security & Caching (`dist-pages/_headers`)**: Generated automatically with exact SHA-256 `<style>` CSP hashes (zero `'unsafe-inline'` scripts), `HSTS preload`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `X-Robots-Tag` noindex guards on `/_data/*`, `/api/*`, `/search`, `/saved`, and `/404.html`, plus 1-year immutable caching on `/assets/*`, `/logos/*`, and `/fonts/*`.
-- **Automatic Limit Guardrails**: Fails the build immediately if total files approach Cloudflare Pages' `20,000`-file limit (currently **~11,150 files** after removing `public/assets/aistudio/` and adding 224 targeted OG PNGs) or if any single file exceeds `25 MB` (largest file currently **~10.4 MB**).
+- **Automatic Limit Guardrails**: Fails the build immediately if total files approach Cloudflare Pages' `20,000`-file limit (currently **~11,150 files** after removing `public/assets/aistudio/` and adding 254 targeted OG PNGs) or if any single file exceeds `25 MB` (largest file currently **~10.4 MB**).
 - **`pages.dev` Lockdown (single-origin enforcement)**: `thefreestack.com` is the only host that serves content. `www.thefreestack.com` and every legacy host 301 to the apex at the edge. The Cloudflare-generated Pages hostname `freestack.pages.dev` **301s to the apex** through an account-level Bulk Redirect (`freestack_pages_dev_to_apex` list + account ruleset `FreeStack bulk redirects`, phase `http_request_redirect`), so a stale link, bookmark, or crawler queue entry lands on the real site instead of a Cloudflare login wall. Preview URLs (`<hash>.freestack.pages.dev`) stay behind the Zero Trust Access application (`FreeStack — pages.dev lockdown`, deny-all) because a Bulk Redirect list item cannot match a wildcard hostname. `_routes.json` uses `include: ['/*']` with static-asset excludes so `functions/_middleware.js` runs on page-like paths only (serving RFC 9727 `Link:` headers and `Accept: text/markdown` negotiation, verified live with `fail_open=true`).
 
 ---
@@ -83,11 +83,11 @@ Applied automatically by Cloudflare Pages on every deploy—no manual Cache Rule
 ## 4. Launch-Day SEO, Verification & Backlink Checklist
 
 1. **Verify Live Production Routes (`https://thefreestack.com`):**
-   - `https://thefreestack.com/` (check HTTPS padlock, `8,470` title, zero console/CSP errors)
+   - `https://thefreestack.com/` (check HTTPS padlock, `8,475` title, zero console/CSP errors)
    - `https://www.thefreestack.com/` (redirects `301` → `https://thefreestack.com/`)
    - `https://thefreestack.com/explore`, `/category/mcp`, `/collections/free-llm-apis`, `/offer/supabase-free-plan`
    - `https://thefreestack.com/robots.txt` (`Allow: /` + 15 AI bots + `Sitemap: https://thefreestack.com/sitemap.xml`)
-   - `https://thefreestack.com/sitemap.xml` (sitemap **index** over `sitemaps/pages.xml`, `sitemaps/offers-mcp.xml`, `sitemaps/offers-apis.xml`, `sitemaps/offers-rest.xml` - 8,525 URLs total, offers freshest-first per child)
+   - `https://thefreestack.com/sitemap.xml` (sitemap **index** over `sitemaps/pages.xml`, `sitemaps/offers-mcp.xml`, `sitemaps/offers-apis.xml`, `sitemaps/offers-rest.xml` - 8,543 URLs total, offers freshest-first per child)
    - `https://thefreestack.com/llms.txt` & `https://thefreestack.com/.well-known/ai-catalog.json`
    - `https://thefreestack.com/nonexistent-page-check` (returns real HTTP `404`)
 2. **Submit Sitemaps to Search Engines:**
