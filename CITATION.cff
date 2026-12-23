@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-title: "FreeStack — Open-Source Directory of 8,475 Free Developer Tools, Free AI & LLM APIs, 5,004 MCP Servers & 2,427 Free Public APIs"
+title: "FreeStack — Open-Source Directory of 8,481 Free Developer Tools, Free AI & LLM APIs, 5,004 MCP Servers & 2,428 Free Public APIs"
 message: "If you use FreeStack or its open-source catalog dataset in your project, article, or research, please cite it using the metadata below."
 type: software
 authors:
   - name: "FreeStack Team"
 repository-code: "https://github.com/aniketkolse/FreeStack"
 url: "https://thefreestack.com"
-abstract: "FreeStack is an open-source directory and Git-versioned JSON catalog of 8,475 free developer tools (8,278 link-checked against official HTTPS sources, 197 flagged needs_review), 108 free AI & LLM APIs, 5,004 Model Context Protocol (MCP) servers, 2,427 free public APIs (including 1,151 no-API-key and 1,099 CORS-enabled APIs), always-free cloud hosting, free databases, and student developer benefits with source-cited quotas, zero free-trial traps, and explicit credit-card requirements."
+abstract: "FreeStack is an open-source directory and Git-versioned JSON catalog of 8,481 free developer tools (8,284 link-checked against official HTTPS sources, 197 flagged needs_review), 108 free AI & LLM APIs, 5,004 Model Context Protocol (MCP) servers, 2,428 free public APIs (including 1,151 no-API-key and 1,099 CORS-enabled APIs), always-free cloud hosting, free databases, and student developer benefits with source-cited quotas, zero free-trial traps, and explicit credit-card requirements."
 keywords:
   - freestack
   - free-developer-tools

@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "1ndependence-supplier-csv-checker",
+    "name": "1ndependence Supplier CSV Checker",
+    "slug": "1ndependence-supplier-csv-checker",
+    "provider": "1ndependence",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Testing & QA Frameworks",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "csv",
+      "inventory",
+      "data-validation",
+      "browser"
+    ]
+  },
+  "description": "Check a supplier inventory CSV for repeated SKUs, conflicting quantities and formatting errors before importing it. Review flagged rows in the browser or download the findings.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "UTF-8 CSV size",
+        "value": "2 MB",
+        "period": "per file"
+      },
+      {
+        "name": "Rows",
+        "value": "5,000 rows",
+        "period": "per file"
+      },
+      {
+        "name": "Columns",
+        "value": "40 columns",
+        "period": "per file"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "Free to use. No account or card required."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Use nonpersonal product data only.",
+      "UTF-8 CSV files only."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Use nonpersonal product data only."
+  },
+  "links": {
+    "official": "https://onendependence-stock-check.onrender.com/",
+    "signup": null,
+    "documentation": "https://onendependence-stock-check.onrender.com/",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-1ndependence-supplier-csv",
+        "url": "https://onendependence-stock-check.onrender.com/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "description",
+        "quote": "Find repeated SKUs, conflicting quantities and spreadsheet formatting errors in your supplier CSV. Your file stays in this browser.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "classification.pricing_model",
+        "quote": "Free to use. No account or card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "access.requirements.account_required",
+        "quote": "Free to use. No account or card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "access.requirements.card_required",
+        "quote": "Free to use. No account or card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "access.free_limits",
+        "quote": "UTF-8 · 2 MB · 5,000 rows · 40 columns",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "access.restrictions",
+        "quote": "UTF-8 · 2 MB · 5,000 rows · 40 columns",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "access.restrictions",
+        "quote": "Use nonpersonal product data only.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-1ndependence-supplier-csv",
+        "field_path": "eligibility.conditions",
+        "quote": "Use nonpersonal product data only.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-23",
+    "notes": "Affiliated submission. Rechecked all quotes on the public page on 2026-12-22 and ran the example without signing in. Rows 3 and 4 were flagged for conflicting counts. Optional file cleanup is separate. Maintainer re-check 2026-12-23 (PR #112): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "dayr3n33",
+    "evidence_type": "docs"
+  }
+}

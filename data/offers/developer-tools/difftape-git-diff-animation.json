@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "difftape-git-diff-animation",
+    "name": "DiffTape",
+    "slug": "difftape-git-diff-animation",
+    "provider": "Hugohong258",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Git & Code Collaboration",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "git",
+      "svg",
+      "cli",
+      "open-source"
+    ]
+  },
+  "description": "Generate animated SVGs from Git diffs or before-and-after code snippets for READMEs and tutorials. The browser editor runs offline and can reopen editable SVGs.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "UTF-8 input size",
+        "value": "2 MiB",
+        "period": "per input"
+      },
+      {
+        "name": "Lines per side",
+        "value": 36,
+        "period": "per clip side"
+      },
+      {
+        "name": "Display columns",
+        "value": 160,
+        "period": "per clip"
+      },
+      {
+        "name": "Tokens",
+        "value": 1600,
+        "period": "per clip"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The official README documents offline operation but does not state a payment card policy."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": []
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://hugohong258.github.io/difftape/",
+    "documentation": "https://github.com/Hugohong258/difftape/blob/v1.0.0/README.md"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "difftape-readme",
+        "url": "https://github.com/Hugohong258/difftape/blob/v1.0.0/README.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "difftape-readme",
+        "field_path": "access.free_limits",
+        "quote": "Each input is limited to 2 MiB of UTF-8 text.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "difftape-readme",
+        "field_path": "access.free_limits",
+        "quote": "A clip supports 36 lines per side, 160 display columns, and 1,600 tokens.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-23",
+    "notes": "Maintainer self-submission for editorial review. Limits were checked against the v1.0.0 README. Maintainer re-check 2026-12-23 (PR #107): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "evidence_type": "github_repo",
+    "featured": false,
+    "contributor": "Hugohong258"
+  }
+}

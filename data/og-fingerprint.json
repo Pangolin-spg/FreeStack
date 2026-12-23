@@ -1,8 +1,8 @@
 {
   "catalog": {
-    "total": 8475,
-    "verified": 8278,
-    "noCard": 8439
+    "total": 8481,
+    "verified": 8284,
+    "noCard": 8442
   },
   "report": [
     "free-tier-state-2026"
@@ -52,6 +52,7 @@
     "alibaba-modelscope-dashscope-qwen3-max",
     "alibaba-qwen3-tts-voice-cloning",
     "alibaba-z-image-turbo-free",
+    "aniwaffle-free-tts-api",
     "ansible-automation-configuration-mgmt",
     "apertus-1-5-70b-vision-reasoning",
     "appwrite-cloud-open-source-baas",

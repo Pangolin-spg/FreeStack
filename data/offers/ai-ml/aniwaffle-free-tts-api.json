@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-aniwaffle-free-tts-api",
+    "name": "Aniwaffle (Free Text-to-Speech API)",
+    "slug": "aniwaffle-free-tts-api",
+    "provider": "Aniwaffle",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "ai-ml",
+    "subcategory": "Audio & Speech Models",
+    "resource_type": "api",
+    "pricing_model": "free_tier",
+    "tags": [
+      "modality:audio",
+      "tts",
+      "text-to-speech",
+      "voice-ai",
+      "speech",
+      "no-card"
+    ]
+  },
+  "description": "Aniwaffle turns text into character speech over HTTP or WebSocket. The personal Free plan includes API access and shares credits with the Playground.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Shared Playground and API credits",
+        "value": "10,000 credits (20 minutes of Flash or 10 minutes of Mono if used exclusively)",
+        "period": "per month across personal Free workspaces"
+      },
+      {
+        "name": "Text input including tags",
+        "value": "500 characters",
+        "period": "per request"
+      },
+      {
+        "name": "Stereo previews",
+        "value": "3 previews of up to 30 seconds each",
+        "period": "lifetime across personal Free workspaces"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "No card required"
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Commercial use is excluded from the Free plan."
+    ],
+    "commercial_use": "not_allowed"
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Personal use only."
+  },
+  "links": {
+    "official": "https://aniwaffle.com",
+    "signup": "https://aniwaffle.com/register",
+    "documentation": "https://aniwaffle.com/docs/quickstart",
+    "pricing": "https://aniwaffle.com/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "pricing",
+        "url": "https://aniwaffle.com/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "api",
+        "url": "https://aniwaffle.com/docs/api-reference",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "docs",
+        "url": "https://aniwaffle.com/docs",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "quickstart",
+        "url": "https://aniwaffle.com/docs/quickstart",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "docs",
+        "field_path": "description",
+        "quote": "Aniwaffle is a text-to-speech API for expressive character voices.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "classification.pricing_model",
+        "quote": "Free $0 /mo",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "classification.resource_type",
+        "quote": "API access",
+        "confidence": "high"
+      },
+      {
+        "source_id": "quickstart",
+        "field_path": "description",
+        "quote": "The example uses Flash and works on Free.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "api",
+        "field_path": "access.free_limits[0]",
+        "quote": "Your personal Free workspaces share 10,000 credits per month (20 minutes of Flash).",
+        "confidence": "high"
+      },
+      {
+        "source_id": "api",
+        "field_path": "access.free_limits[0]",
+        "quote": "Playground and the API share one credit balance.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.free_limits[0]",
+        "quote": "A minute of Flash uses 500 credits, Mono 1,000 and Stereo 2,000.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.free_limits[0]",
+        "quote": "Audio if spend on one model Flash 20 min Mono 10 min",
+        "confidence": "high"
+      },
+      {
+        "source_id": "api",
+        "field_path": "access.free_limits[1]",
+        "quote": "Text per request (one-shot, stream or job), including tags Free 500 characters",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.free_limits[2]",
+        "quote": "Your personal Free workspaces share three Stereo previews in total, up to 30 seconds each. These previews do not renew.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.requirements.card_required",
+        "quote": "No card required",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "If you're new to Aniwaffle, create an account to get a workspace for Studio and the API.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "eligibility.conditions",
+        "quote": "Personal use",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.restrictions[0]",
+        "quote": "Commercial use No",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docs",
+        "field_path": "description",
+        "quote": "Send text over HTTP or WebSocket and get speech back",
+        "confidence": "high"
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.commercial_use",
+        "quote": "Commercial use No",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-23",
+    "notes": "Self-submission by the Aniwaffle team (issue #100). Awaiting independent maintainer review. Maintainer re-check 2026-12-23 (PR #114): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "wawajes",
+    "evidence_type": "pricing_doc"
+  }
+}

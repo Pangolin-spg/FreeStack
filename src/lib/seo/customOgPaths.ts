@@ -53,6 +53,7 @@ export const CUSTOM_OFFER_OG_SLUGS: ReadonlySet<string> = new Set([
   'alibaba-modelscope-dashscope-qwen3-max',
   'alibaba-qwen3-tts-voice-cloning',
   'alibaba-z-image-turbo-free',
+  'aniwaffle-free-tts-api',
   'ansible-automation-configuration-mgmt',
   'apertus-1-5-70b-vision-reasoning',
   'appwrite-cloud-open-source-baas',

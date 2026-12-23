@@ -82,8 +82,8 @@ test('APIs category includes the self-submitted Pangolinfo Amazon Scraper API as
   const needsReview = apis.filter((offer) => offer.verification.status === 'needs_review');
   const pangolinfo = apis.find((offer) => offer.identity.slug === 'pangolinfo-amazon-scraper-api');
 
-  assert.equal(apis.length, 2427, `Expected 2427 APIs, found ${apis.length}`);
-  assert.equal(verified.length, 2231, `Expected 2231 verified APIs, found ${verified.length}`);
+  assert.equal(apis.length, 2428, `Expected 2428 APIs, found ${apis.length}`);
+  assert.equal(verified.length, 2232, `Expected 2232 verified APIs, found ${verified.length}`);
   assert.equal(needsReview.length, 196, `Expected 196 APIs awaiting review, found ${needsReview.length}`);
   assert.ok(pangolinfo, 'Expected the Pangolinfo Amazon Scraper API catalog entry');
   assert.equal(pangolinfo.verification.status, 'needs_review');
@@ -124,11 +124,11 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 119 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 123 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 119, `Expected 119 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 123, `Expected 123 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {

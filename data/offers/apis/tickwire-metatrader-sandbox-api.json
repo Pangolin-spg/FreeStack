@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "tickwire-metatrader-sandbox-api",
+    "name": "Tickwire MetaTrader Sandbox API",
+    "slug": "tickwire-metatrader-sandbox-api",
+    "provider": "Tickwire Labs",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Finance",
+    "resource_type": "api",
+    "pricing_model": "free_tier",
+    "tags": [
+      "public-api",
+      "rest-api",
+      "websocket-api",
+      "mcp",
+      "finance",
+      "metatrader",
+      "trading",
+      "no-card"
+    ]
+  },
+  "description": "Free simulated MetaTrader 4 and MetaTrader 5 accounts behind the real Tickwire REST, WebSocket and MCP API. Anonymous sign-up returns a sandbox key and a connected account without a card, broker login or terminal boot, so developers can test account reads, streaming and order handling before using live infrastructure.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Simulated MT4 or MT5 accounts",
+        "value": "5 accounts",
+        "period": "per sandbox"
+      },
+      {
+        "name": "API requests",
+        "value": "10 requests per second, bursts of 20",
+        "period": "per account"
+      },
+      {
+        "name": "Active sandbox keys",
+        "value": "5 keys",
+        "period": "per sandbox"
+      },
+      {
+        "name": "API tokens, read-only keys and agent keys",
+        "value": "20 each",
+        "period": "per sandbox"
+      },
+      {
+        "name": "Anonymous sandbox creation",
+        "value": "5 sandboxes per hour and 10 sandboxes per day",
+        "period": "per address"
+      },
+      {
+        "name": "Anonymous sandbox retention",
+        "value": "Deleted after 7 days without an API call",
+        "period": "per sandbox"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "The official sandbox documentation says no card, no broker login and no subscription are needed. Anonymous sign-up does not require sign-in.",
+      "phone_verification": "unknown",
+      "id_kyc": "unknown",
+      "waitlist": "not_required"
+    },
+    "commercial_use": "unknown",
+    "end_date": null,
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "This entry covers the simulated sandbox only. Sandbox keys cannot see or touch live accounts, and live keys cannot see or touch sandbox accounts.",
+      "Anonymous sandbox keys are limited to sandbox accounts, trading, streaming and reads. They cannot create webhooks, pre-trade hooks, agent keys or more keys, and cannot change risk-management trackers or guard rules.",
+      "Sandbox balances, positions and orders are simulated in memory and can reset after redeploy, inactivity or a sandbox restart.",
+      "Anonymous sandboxes are deleted after 7 days without an API call."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Public anonymous sandbox sign-up. Availability is subject to the documented per-address creation limits."
+  },
+  "links": {
+    "official": "https://tickwire.io/",
+    "signup": "https://tickwire.io/docs/sandbox/",
+    "documentation": "https://tickwire.io/docs/sandbox/",
+    "pricing": "https://tickwire.io/pricing/"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "tickwire-sandbox-docs",
+        "url": "https://tickwire.io/docs/sandbox/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "You don’t need a card, a broker login or a subscription",
+        "confidence": "high",
+        "notes": "The same passage says everything built against the sandbox works unchanged on a live account."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "Get a sandbox key and a connected MT5 account (no sign-in needed)",
+        "confidence": "high",
+        "notes": "Anonymous sign-up is documented as the first-call path."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "classification.pricing_model",
+        "quote": "Sandbox usage is never billed and never counts as a seat.",
+        "confidence": "high",
+        "notes": "This supports classification as an ongoing free tier rather than a time-limited trial."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.free_limits",
+        "quote": "Up to 5 accounts per sandbox, and 10 requests per second per account (bursts of 20).",
+        "confidence": "high",
+        "notes": "Account count and request rate limit."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.free_limits",
+        "quote": "A sandbox also holds up to 5 active sandbox keys and 20 each of API tokens, read-only keys and agent keys.",
+        "confidence": "high",
+        "notes": "Key and token limits."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.free_limits",
+        "quote": "Anonymous sign-up allows 5 sandboxes an hour and 10 a day from one address.",
+        "confidence": "high",
+        "notes": "Creation limits."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.free_limits",
+        "quote": "A sandbox from anonymous sign-up is deleted, with its keys and accounts, after 7 days without an API call.",
+        "confidence": "high",
+        "notes": "Anonymous retention rule."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.restrictions",
+        "quote": "A sandbox key can’t see or touch a live account, and a live key can’t see or touch a sandbox one.",
+        "confidence": "high",
+        "notes": "Sandbox and live isolation boundary."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.restrictions",
+        "quote": "A key from anonymous sign-up is limited to your sandbox accounts, trading, streaming and reads. It can’t create webhooks, pre-trade hooks, agent keys or more keys, and it can’t create, change or delete risk-management trackers or guard rules",
+        "confidence": "high",
+        "notes": "Anonymous-key capability boundary."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "access.restrictions",
+        "quote": "Balances, positions and orders live in memory. They reset when you redeploy the account, and may reset after a week of inactivity or a sandbox restart.",
+        "confidence": "high",
+        "notes": "Simulated-state durability boundary."
+      },
+      {
+        "source_id": "tickwire-sandbox-docs",
+        "field_path": "description",
+        "quote": "The sandbox gives you MT4 and MT5 accounts that answer the real API but run on a simulated terminal.",
+        "confidence": "high",
+        "notes": "Describes the resource accurately."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-22",
+    "notes": "Provider self-submission by Desmath3 / Tickwire Labs (PR #102, closes #93). Scoped strictly to the ongoing simulated MT4/MT5 sandbox only. All 11 evidence quotes independently re-verified verbatim against https://tickwire.io/docs/sandbox/ on 2026-12-22."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "evidence_type": "docs",
+    "featured": false,
+    "contributor": "tickwire"
+  }
+}

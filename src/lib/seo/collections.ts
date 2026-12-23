@@ -91,7 +91,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     heroSummary:
       'Call live JSON and REST endpoints immediately without registration, OAuth handshakes, or secret rotation. Built for frontend demos, coding portfolios, and hackathons.',
     editorialIntro:
-      'Finding reliable open APIs without authentication hurdles saves hours when prototyping dashboards, student assignments, or live frontend tutorials. This curated directory filters FreeStack’s 2,426 public APIs down to 1,151 endpoints tagged no-api-key across finance, government data, geocoding, weather, games, and developer utilities.',
+      'Finding reliable open APIs without authentication hurdles saves hours when prototyping dashboards, student assignments, or live frontend tutorials. This curated directory filters FreeStack’s 2,427 public APIs down to 1,151 endpoints tagged no-api-key across finance, government data, geocoding, weather, games, and developer utilities.',
     apiQueryString: 'category=apis-integrations&tag=no-api-key&sort=relevance',
     parentCategory: 'apis-integrations',
     accentColor: 'sky-blue',

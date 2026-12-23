@@ -119,6 +119,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'particle-ai-particle-1-multimodal',
     'recursive-flint-v1-0-262k',
     'thinkingmachines-inkling-2-small',
+    'aniwaffle-free-tts-api',
   ],
 
   mcp: [
@@ -212,6 +213,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'google-firebase-development-api',
     'cloudflare-development-api',
     'resend-free-tier',
+    'tickwire-metatrader-sandbox-api',
     'sendgrid-email-api',
     'auth0-authentication-authorization-api',
     'notion-documents-productivity-api',
@@ -264,6 +266,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'google-slides-development-api',
     'google-photos-photography-api',
     'google-safe-browsing-anti-malware-api',
+    'pangolinfo-amazon-scraper-api',
   ],
 
   'design-creative': [
@@ -735,6 +738,10 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'zen-workload-cli',
     'binorytools-json-formatter',
     'amafloat-local-inference',
+    'priceguard-woo',
+    'copyhop-artifact-debugger',
+    'difftape-git-diff-animation',
+    '1ndependence-supplier-csv-checker',
   ],
 
   'security-networking': [

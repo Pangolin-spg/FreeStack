@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "copyhop-artifact-debugger",
+    "name": "Copyhop",
+    "slug": "copyhop-artifact-debugger",
+    "provider": "João Rabuge",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Debugging",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "github-actions",
+      "docker",
+      "ci-cd",
+      "debugging"
+    ]
+  },
+  "description": "Trace a missing GitHub Actions artifact through Docker build context and COPY. Replay a proposed fix in a static simulation without running the workflow or building an image.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Artifact path tracing",
+        "value": null,
+        "period": "per trace"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official documentation does not specify a payment card requirement."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Later stages, shell commands and the final image are outside this model."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://joaorabuge.github.io/copyhop/",
+    "documentation": "https://github.com/joaorabuge/copyhop/blob/ee68fd45514b67afedcaa9af3c987fc456786620/README.md",
+    "pricing": null,
+    "signup": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "readme",
+        "url": "https://github.com/joaorabuge/copyhop/blob/ee68fd45514b67afedcaa9af3c987fc456786620/README.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/joaorabuge/copyhop/blob/ee68fd45514b67afedcaa9af3c987fc456786620/LICENSE",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.free_limits[0]",
+        "quote": "Give Copyhop one generated path, a GitHub Actions workflow and a Dockerfile.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.requirements.account_required",
+        "quote": "No download, installation or account required.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "No runner, shell command or Docker build from your workflow is executed.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Replay a proposed fix before spending another CI run.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.restrictions[0]",
+        "quote": "Later stages, shell commands and the final image are outside this model.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-23",
+    "notes": "Self-submission by joaorabuge, the Copyhop maintainer. The documentation does not specify a payment card policy or a numeric quota. Maintainer re-check 2026-12-23 (PR #110): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "featured": false,
+    "contributor": "joaorabuge",
+    "evidence_type": "docs"
+  }
+}

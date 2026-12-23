@@ -116,6 +116,18 @@ async function main(): Promise<void> {
     sourceLabel = gitRange ? `git diff ${gitRange}` : 'data/offer-history.json';
   }
 
+  // Explicit targeted paths (comma-separated, same-origin only) merged into the
+  // batch — e.g. new hub/stack pages a git-diff of data/offers cannot express.
+  const explicitPaths = (readArg('--paths') ?? '')
+    .split(',')
+    .map((p) => p.trim())
+    .filter((p) => p.startsWith('/') && !p.includes('..') && !p.includes('?') && !p.includes('#'));
+  if (explicitPaths.length > 0) {
+    const extraUrls = explicitPaths.map((p) => `${ORIGIN}${p}`);
+    urls = [...new Set([...urls, ...extraUrls])].sort();
+    sourceLabel += ` + --paths (${extraUrls.length})`;
+  }
+
   console.log(`[submit-indexnow] source=${sourceLabel}`);
   console.log(`[submit-indexnow] prepared ${urls.length} canonical verified URL(s)`);
   if (urls.length > 0) {

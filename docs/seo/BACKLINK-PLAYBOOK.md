@@ -4,7 +4,7 @@
 
 ## Goal
 
-Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,273 verified / 8,469 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
+Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,279 verified / 8,475 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
 
 ## Non-negotiable constraints (from CONTRIBUTING.md + standing rules)
 
@@ -33,7 +33,7 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
 3. Submit FreeStack with:
    - Title: `The FreeStack — Verified Free Developer Tools & APIs`
    - URL: `https://thefreestack.com/`
-   - Description: keep it under ~25 words and factual, e.g. "Account-free directory of 8,273 verified free developer tools, AI APIs, MCP servers, and public APIs, with limits, credit-card rules, and official source citations."
+   - Description: keep it under ~25 words and factual, e.g. "Account-free directory of 8,279 verified free developer tools, AI APIs, MCP servers, and public APIs, with limits, credit-card rules, and official source citations."
    - Category: Developer Tools / Directories / APIs
 4. Record the submission URL and date in the outreach log (gitignored local file only — never commit URLs/credentials).
 
@@ -74,7 +74,7 @@ FreeStack could be a useful addition:
 
 https://thefreestack.com/collections/no-credit-card
 
-It covers 8,438 verified tools that require no credit card, with limits pulled
+It covers 8,439 verified tools that require no credit card, with limits pulled
 directly from provider documentation. Feel free to link it if it's helpful — no
 reciprocation asked.
 
@@ -118,7 +118,7 @@ Do not log email addresses or personal data in the repository.
 
 - Do not buy links or use link farms.
 - Do not submit to directories that require payment, affiliate tags, or reciprocal links.
-- Do not claim "8,273 verified" unless you have confirmed the current count from `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
+- Do not claim "8,279 verified" unless you have confirmed the current count from `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
 - Do not run live IndexNow submissions or bulk link posting until the owner reviews this summary.
 
 ## Success signals (owner-verifiable)

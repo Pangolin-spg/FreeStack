@@ -82,7 +82,7 @@ const HOME_CURATED_STACKS: ReadonlyArray<{
   {
     slug: 'free-llm-apis',
     label: 'Free AI & LLM APIs',
-    subtitle: '108 AI models · RPM & context limits',
+    subtitle: '109 AI models · RPM & context limits',
     color: 'sky-blue',
   },
   {

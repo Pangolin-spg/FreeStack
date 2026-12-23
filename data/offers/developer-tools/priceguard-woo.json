@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "priceguard-woo",
+    "name": "PriceGuard for WooCommerce",
+    "slug": "priceguard-woo",
+    "provider": "LightKit Tools",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Testing & QA Frameworks",
+    "resource_type": "developer_tool",
+    "pricing_model": "free_tier",
+    "tags": [
+      "cli",
+      "csv",
+      "woocommerce",
+      "ecommerce",
+      "margin-audit",
+      "browser"
+    ]
+  },
+  "description": "Audit WooCommerce supplier XLSX and CSV price sheets locally in your browser or via the MIT CLI before import. Flags negative-margin SKUs, European comma-decimal zero-price traps, pack-size jumps, and stripped Stock columns with zero server uploads.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Browser-local pre-import SKU check",
+        "value": "50 SKUs",
+        "period": "per check"
+      },
+      {
+        "name": "MIT CLI supplier CSV linting (woo-supplier-csv-lint)",
+        "value": null,
+        "period": "per local run"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "Official pages state no account or WordPress admin login is required for local checks. The free checker section does not state a payment-card policy."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Free Local Checker handles up to 50 SKUs in the browser; multi-sheet XLSX parsing and white-label approval reports require a paid license.",
+      "Browser auditor requires JavaScript to run locally in the browser tab."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Free Local Checker ($0) in browser; companion CLI woo-supplier-csv-lint is MIT licensed."
+  },
+  "links": {
+    "official": "https://lightkittools.site/priceguard/",
+    "signup": null,
+    "documentation": "https://github.com/Zhangxiancheng63/woo-supplier-csv-lint",
+    "pricing": "https://lightkittools.site/priceguard/buy.html"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "priceguard-page",
+        "url": "https://lightkittools.site/priceguard/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "lightkit-home",
+        "url": "https://lightkittools.site/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "cli-repo",
+        "url": "https://github.com/Zhangxiancheng63/woo-supplier-csv-lint",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "priceguard-page",
+        "field_path": "access.free_limits",
+        "quote": "Free Local Checker ($0): Run browser-local pre-import checks up to 50 SKUs with built-in sample data.",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the PriceGuard official page."
+      },
+      {
+        "source_id": "priceguard-page",
+        "field_path": "access.requirements.account_required",
+        "quote": "all parsing and integer-cent margin math happen inside your browser tab with zero server uploads and no WordPress admin login required.",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the PriceGuard official page."
+      },
+      {
+        "source_id": "lightkit-home",
+        "field_path": "access.requirements.account_required",
+        "quote": "No accounts, no cloud storage, and zero external network requests.",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the LightKit Tools official homepage."
+      },
+      {
+        "source_id": "priceguard-page",
+        "field_path": "access.restrictions",
+        "quote": "Unlimited SKUs, multi-sheet XLSX parsing, and white-label approval reports.",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the paid-tier comparison line on the PriceGuard official page."
+      },
+      {
+        "source_id": "cli-repo",
+        "field_path": "access.free_limits",
+        "quote": "Catch silent WooCommerce supplier CSV bugs locally in your terminal before running a store import.",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the woo-supplier-csv-lint GitHub repository README."
+      },
+      {
+        "source_id": "cli-repo",
+        "field_path": "eligibility.conditions",
+        "quote": "MIT © LightKit Tools",
+        "confidence": "high",
+        "notes": "Quoted verbatim from the License section of the woo-supplier-csv-lint repository."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-23",
+    "notes": "Maintainer self-submission by Zhangxiancheng63 (LightKit Tools, support@lightkittools.site; addresses #101). Left as needs_review per CONTRIBUTING.md for independent maintainer verification. Maintainer re-check 2026-12-23 (PR #120): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "featured": false,
+    "contributor": "Zhangxiancheng63",
+    "evidence_type": "github_repo"
+  }
+}

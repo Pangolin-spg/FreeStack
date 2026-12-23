@@ -76,6 +76,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
 
   // APIs & Integrations
   'github-rest-graphql-api': '/logos/github.svg',
+  'tickwire-metatrader-sandbox-api': '/logos/tickwire.svg',
   'melega-space-public-read-api': '/logos/brand-melegaspace.webp',
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
   'open-meteo-weather-api': '/logos/open-meteo.webp',
@@ -1050,6 +1051,11 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'flameshot-open-source-screenshot-annotation': '/logos/brand-flameshot.webp',
   'rustdesk-open-source-remote-desktop-collab': '/logos/brand-rustdesk.webp',
   'flow-launcher-open-source-windows-launcher': '/logos/brand-flowlauncher.webp',
+  'priceguard-woo': '/logos/priceguard-woo.svg',
+  'copyhop-artifact-debugger': '/logos/copyhop.svg',
+  'difftape-git-diff-animation': '/logos/difftape-git-diff-animation.svg',
+  '1ndependence-supplier-csv-checker': '/logos/1ndependence.svg',
+  'aniwaffle-free-tts-api': '/logos/aniwaffle.svg',
 };
 
 const PROVIDER_FALLBACKS: Array<[RegExp, string]> = [

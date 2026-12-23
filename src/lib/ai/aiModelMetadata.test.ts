@@ -53,10 +53,16 @@ describe('AI Models Catalog, Modality Differentiation, Context Window & Brand Lo
       assert.ok(mod, `Missing modality for ${offer.identity.slug}`);
       modalityCounts.set(mod.id, (modalityCounts.get(mod.id) ?? 0) + 1);
 
-      // Frameworks/agent tools (developer_tool) have no intrinsic context
-      // window of their own; only model/API offers must declare one.
+      // Speech APIs can specify input in characters instead of a token window.
       if (offer.classification.resource_type !== 'developer_tool') {
         const ctx = getAiContextWindow(offer);
+        if (mod.id === 'audio' && offer.classification.resource_type === 'api' && !ctx) {
+          const characterLimit = offer.access.free_limits.some(
+            (limit) => limit.period === 'per request' && /^[1-9]\d* characters$/.test(String(limit.value))
+          );
+          assert.ok(characterLimit, `Expected a character limit per request for ${offer.identity.slug}`);
+          continue;
+        }
         assert.ok(ctx && ctx.tokens >= 8000, `Expected valid context window for ${offer.identity.slug}`);
       }
     }
