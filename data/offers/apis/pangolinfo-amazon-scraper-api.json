@@ -50,7 +50,9 @@
       "duration": "Credits reset monthly.",
       "auto_renewal": null
     },
-    "restrictions": []
+    "restrictions": [
+      "Public, unauthenticated marketplace pages only. Pangolinfo's User Agreement (v2026.12.20, Sections 5.4 and 5.7) prohibits using the service to bypass authentication barriers or access password-protected accounts, private merchant backends, or paywalled content, and places compliance with laws applicable in the customer's and target jurisdictions on the customer. Section 7.1 gives no warranty of non-infringement of third-party website terms, so no permission from the target platform is claimed here."
+    ]
   },
   "eligibility": {
     "student_access": "unknown",
@@ -76,6 +78,12 @@
         "url": "https://docs.pangolinfo.com/en-api-reference/amazonApi/amazonScrapeAPI",
         "source_type": "official_docs",
         "checked_at": "2026-12-22"
+      },
+      {
+        "id": "pangolinfo-user-agreement",
+        "url": "https://www.pangolinfo.com/user-agreement/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-23"
       }
     ],
     "claims": [
@@ -127,6 +135,34 @@
         "quote": "Pangolinfo Amazon Scraper API reference: endpoint URL, Bearer authentication, US ZIP targeting parameters, and structured JSON/Markdown response examples.",
         "confidence": "high",
         "notes": null
+      },
+      {
+        "source_id": "pangolinfo-user-agreement",
+        "field_path": "access.restrictions",
+        "quote": "Our Services are designed exclusively to retrieve publicly accessible, unauthenticated commercial web data (such as public e-commerce product listings, pricing, aggregated product reviews, and public search engine result pages).",
+        "confidence": "high",
+        "notes": "User Agreement Section 5.4, opening sentence (v2026.12.20)."
+      },
+      {
+        "source_id": "pangolinfo-user-agreement",
+        "field_path": "access.restrictions",
+        "quote": "No Authentication Bypass or Disruption: Bypass authentication barriers, crack proprietary encryption or DRM, access password-protected user accounts, private merchant backends, or paywalled content, or launch denial-of-service attacks or impair the normal operation of any third-party website;",
+        "confidence": "high",
+        "notes": "User Agreement Section 5.4(c) prohibited target, listed under \"Customer covenants that it shall NOT use the Services to engage in any of the following\"."
+      },
+      {
+        "source_id": "pangolinfo-user-agreement",
+        "field_path": "access.restrictions",
+        "quote": "Customer warrants that all API queries initiated by it and its downstream utilization of public commercial data comply with all laws and regulations applicable to Customer and its target jurisdictions.",
+        "confidence": "high",
+        "notes": "User Agreement Section 5.7."
+      },
+      {
+        "source_id": "pangolinfo-user-agreement",
+        "field_path": "access.restrictions",
+        "quote": "WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, CONTINUOUS AVAILABILITY, COMPLETENESS, 100% REAL-TIME ACCURACY, FIXED MILLISECOND LATENCY, OR NON-INFRINGEMENT OF THIRD-PARTY WEBSITE TERMS.",
+        "confidence": "high",
+        "notes": "User Agreement Section 7.1 \"AS IS\" disclaimer. Included so the record does not over-claim: Pangolinfo gives no warranty that use complies with a target site's own terms."
       }
     ]
   },
